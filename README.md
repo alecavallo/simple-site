@@ -2,6 +2,8 @@
 
 Static website hosted on AWS S3 with high availability (HA) and content distribution network (CDN)
 
+**Guide:** [Host a Static Website on AWS S3 with CloudFront](https://stoneitcloud.com/blog/static-website.html) — the step-by-step walkthrough of this repository, including the real monthly cost breakdown.
+
 ## Objective
 
 It's pretty common that when you starts your project you want to tell eveyone about your awesome idea, but in general your budget is reduced.
